@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-06T15:16:22Z",
-  "run_id": 166349,
+  "generated_at": "2026-12-06T23:56:09Z",
+  "run_id": 166351,
   "feeds_processed": 11,
   "feeds_skipped": 24,
   "feeds_failed": 1,
   "counts": {
-    "ips": 204390,
+    "ips": 204692,
     "urls": 299,
     "domains": 393222,
     "hashes": 11413
   },
-  "runtime_seconds": 5
+  "runtime_seconds": 4
 }
