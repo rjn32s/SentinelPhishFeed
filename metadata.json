@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-07T22:29:44Z",
-  "run_id": 166359,
+  "generated_at": "2026-12-08T09:54:34Z",
+  "run_id": 166363,
   "feeds_processed": 11,
   "feeds_skipped": 24,
   "feeds_failed": 1,
   "counts": {
-    "ips": 205744,
+    "ips": 206403,
     "urls": 300,
     "domains": 393231,
     "hashes": 11413
