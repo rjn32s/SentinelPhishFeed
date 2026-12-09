@@ -39,12 +39,12 @@ All indicators are deduplicated, normalized, and ingestion-ready.
 <!-- STATS:START -->
 ## Latest Statistics
 
-- IPs: 209,080
-- URLs: 298
+- IPs: 209,011
+- URLs: 300
 - Domains: 393,232
 - Hashes: 11,413
 
-Last updated: 2026-12-08T23:08:07Z
+Last updated: 2026-12-09T09:47:40Z
 <!-- STATS:END -->
 
 ---
